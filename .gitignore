@@ -1,5 +1,5 @@
 
-src/it-automata-history-mecha.pdf
+*.pdf
 
 ## Core latex/pdflatex auxiliary files:
 *.aux
